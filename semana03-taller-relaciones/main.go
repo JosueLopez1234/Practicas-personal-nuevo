@@ -10,7 +10,6 @@ func main() {
 
 	//Crear repo usando la interfaz
 	var repo cafeteria.Repository = cafeteria.NewRepoMemoria()
-
 	repo.GuardarCliente(cafeteria.Cliente{ID: 1, Nombre: "Carlos", Carrera: "Sistemas", Saldo: 50})
 	repo.GuardarCliente(cafeteria.Cliente{ID: 2, Nombre: "Xavier", Carrera: "Industrial", Saldo: 30})
 
